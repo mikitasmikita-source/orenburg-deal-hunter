@@ -1,3 +1,4 @@
+
 {
   "city": "Оренбург",
   "require_city_mention": false,
@@ -28,5 +29,10 @@
     "смартфон",
     "телефон"
   ],
-  "feeds": []
+  "feeds": [
+    {
+      "name": "Avito Оренбург",
+      "url": "https://avito2rss.duck.consulting/feeds/64232.atom"
+    }
+  ]
 }
