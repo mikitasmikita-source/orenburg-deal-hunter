@@ -1,0 +1,32 @@
+{
+  "city": "Оренбург",
+  "require_city_mention": false,
+  "city_terms": [
+    "Оренбург",
+    "Оренбургская область"
+  ],
+  "max_price_rub": null,
+  "keywords": [
+    "видеокарта",
+    "rtx",
+    "gtx",
+    "radeon",
+    "процессор",
+    "ryzen",
+    "intel",
+    "материнская плата",
+    "оперативная память",
+    "ddr4",
+    "ddr5",
+    "ssd",
+    "iphone",
+    "айфон",
+    "samsung",
+    "xiaomi",
+    "poco",
+    "redmi",
+    "смартфон",
+    "телефон"
+  ],
+  "feeds": []
+}
